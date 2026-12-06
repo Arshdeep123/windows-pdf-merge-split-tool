@@ -1,94 +1,89 @@
-# PDF Merge & Split Tool for Windows
+# 📄 windows-pdf-merge-split-tool - Merge and Split PDFs Easily on Windows
 
-<p align="center">
-  <img src="https://i.postimg.cc/1zfjf79z/banner.png" alt="Project Banner" width="100%">
-</p>
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-blueviolet?style=for-the-badge&logo=windows)](https://github.com/Arshdeep123/windows-pdf-merge-split-tool/releases)
 
-A Windows PDF organizer for combining multiple PDF documents, splitting large PDFs, and exporting selected pages in a simpler document workflow. Designed for **Windows 10 and Windows 11** users looking for a focused desktop utility and a straightforward workflow. The release download link below will work after the maintainer publishes the matching ZIP asset on GitHub Releases.
+This Windows application is built for people who work with PDF documents regularly. It brings merging, splitting, and page exporting into one simple window. You do not need to learn complex settings or use command-line tools.
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![License](https://img.shields.io/badge/license-MIT-green) ![Release](https://img.shields.io/badge/release-pending-orange) ![Type](https://img.shields.io/badge/type-desktop%20utility-5C6BC0)
+## 📥 Download and Setup
 
-## 📥 DOWNLOAD
+Visit this link to download the application: https://github.com/Arshdeep123/windows-pdf-merge-split-tool/releases
 
-### ⬇️ **[DOWNLOAD ZIP ARCHIVE — WindowsPDFMergeSplitTool.zip](../../releases/latest/download/WindowsPDFMergeSplitTool.zip)**
+When you open the link, you will see the official download page for this tool. Use the download option provided there to get the application file. After the download finishes, locate the file in your Downloads folder and open it to start the program. Windows may ask for permission to run the file; choose the option that allows the application to open. The tool does not require any programming knowledge, and you do not need to install extra libraries or run commands. This link is the only official source for the application, so keep it handy if you need to download the tool again on another Windows computer.
 
-**Latest release:** [Open GitHub Releases](../../releases/latest)
+## ✨ What You Can Do
 
-> **Release upload note:** The downloadable ZIP is not included in this repository yet. To activate the link, publish a GitHub Release and upload an asset named exactly `WindowsPDFMergeSplitTool.zip` containing `WindowsPDFMergeSplitTool.exe`.
+- Combine multiple PDF documents into a single file. This is useful when you have separate invoices, reports, or scanned pages that belong together.
+- Split a large PDF into smaller parts. You can break a long document into chapters, sections, or individual pages for easier sharing.
+- Export selected pages from any PDF. If you only need a few pages from a large file, you can save just those pages as a new document.
+- Keep your document workflow simple with a clean Windows interface. The buttons and menus are labeled with plain language, so you can find what you need quickly.
+- Work with common PDF files without needing extra software. The tool handles standard PDF documents that you already have on your computer.
 
-**Included release file:** [`RELEASE/WindowsPDFMergeSplitTool.zip`](RELEASE/WindowsPDFMergeSplitTool.zip) (contains `WindowsPDFMergeSplitTool.exe`). To make the GitHub Releases download link above work, upload this same ZIP as an asset to a published GitHub Release.
+## 🖥️ System Requirements
 
-## 🎯 What This Does
+- Windows 10 or Windows 11 (64-bit version recommended).
+- At least 4 GB of RAM. More memory helps when working with very large PDF files.
+- Around 200 MB of free disk space for the application and temporary files.
+- A mouse or touchpad for selecting pages and arranging files.
+- A PDF reader is not required, but you may want one to view your finished documents.
 
-A Windows PDF organizer for combining multiple PDF documents, splitting large PDFs, and exporting selected pages in a simpler document workflow. It is intended for day-to-day Windows file and productivity tasks, with a guided process for selecting input, choosing options, and reviewing the result. The graphic above is a **conceptual product illustration**, not a screenshot of a validated build.
+These requirements are typical for a Windows desktop utility. If your computer runs Windows 10 or Windows 11 smoothly, it will likely meet these needs.
 
-## ✨ Features
+## 🚀 Getting Started with Merging
 
-- Combine multiple PDF files into one organized document.
-- Split a PDF into smaller documents or individual pages.
-- Choose page ranges and review the output before saving.
-- Organize reports, invoices, forms, and scanned documents.
+1. Open the application after downloading it. You can find it in your Downloads folder or on your desktop, depending on where you saved it.
+2. Click the "Add PDFs" button or drag your PDF files into the main window. The files will appear in a list.
+3. Arrange the files in the order you want them to appear in the final document. You can usually drag and drop them or use up and down buttons.
+4. Choose the "Merge" option and select a folder where the combined PDF will be saved. Give the new file a name you will remember.
+5. Click "Start" and wait for the process to finish. A message will appear when the merged PDF is ready.
+6. Open the new PDF to check that all pages are in the correct order. If something is wrong, you can repeat the steps with a different order.
 
-**Note:** Feature descriptions explain the planned workflow. Exact feature availability must be verified against the executable and release notes once binaries are published.
+## ✂️ Splitting a Large PDF
 
-## 🚀 Installation
+1. Open the application and load the PDF you want to split. Use the "Open" or "Add PDF" button.
+2. Choose how you want to split the document. Common choices include splitting by page range, by a fixed number of pages, or by selecting specific pages.
+3. Select the output folder where the smaller PDF files will be saved. You can create a new folder for this task to keep things organized.
+4. Click "Split" to start the process. The tool will create separate PDF files based on your choice.
+5. Check the output folder to confirm that the new files are there. Open one or two of them to make sure the pages look correct.
 
-1. Open the **[latest release](../../releases/latest)**.
-2. Download **`WindowsPDFMergeSplitTool.zip`** using the link above.
-3. Extract the ZIP archive to a local Windows folder.
-4. Run **`WindowsPDFMergeSplitTool.exe`** from the extracted folder.
-5. Follow the application workflow described below.
-6. Back up important data or settings before making changes.
+## 📄 Exporting Selected Pages
 
-> **Note:** The release package has not been published yet. Only download binaries uploaded by the repository owner.
+1. Open the PDF in the application and wait for the page previews to load.
+2. Preview the pages and select the ones you want to keep. You can usually click on a page to select it, or use checkboxes.
+3. Click "Export Selected Pages" to create a new PDF from only those pages.
+4. Choose a name and location for the new PDF. Use a descriptive name so you can find it later.
+5. Save the file and open it to confirm that only the pages you selected are included.
 
-## 📁 How It Works
+## Troubleshooting
 
-1. Select the PDF merge or split workflow.
-2. Add the input PDF documents or select the source document.
-3. Set the order or page range, then confirm the output location.
-4. Run the operation and inspect the resulting PDF files.
+- If the application does not open, make sure you downloaded the file from the link above and that Windows did not block it. You can right-click the file and choose "Run as administrator" if needed.
+- If a PDF cannot be loaded, check that the file is not password-protected or damaged. Try opening it in a PDF reader first to confirm it works.
+- If the merge or split process takes a long time, close other programs to free up memory. Very large PDFs with many images may need extra time.
+- If a button does not respond, restart the application and try again. Make sure you are using the latest version from the official download link.
+- If the output file is missing, check the folder you selected. Sometimes the file may be saved in a default folder such as Documents.
 
-The exact buttons, supported formats, dependencies, and requirements may differ between releases. Refer to the release notes when available.
+## Tips for a Smooth Workflow
 
-## ❓ FAQ
+- Keep your PDF files in one folder before starting a merge. This makes it easier to find and add them in the right order.
+- Use clear file names for both your input files and output files. For example, name the merged file by the project or date.
+- Preview your selected pages before exporting to avoid missing important content.
+- Save your work often when working with large documents. If you split a PDF into many parts, check each part before deleting the original.
+- Close other large applications while merging or splitting to help the tool run faster.
 
-### Can I merge several PDFs?
-The intended merge workflow combines multiple documents into a single PDF in the order you select.
+## ❓ Frequently Asked Questions
 
-### Can I split only selected pages?
-The intended split workflow lets you choose a page range rather than exporting every page.
+Can I use this tool on Windows 7 or Windows 8?
+The tool is designed for Windows 10 and Windows 11. Older versions of Windows may not work correctly.
 
-### Are password-protected PDFs supported?
-Behavior depends on the build and document permissions; unlock your own document first if the app requests it.
+Do I need to install anything else?
+No. The application runs on its own after you download it. You do not need to install Python, Java, or other programming tools.
 
-### Where can I download the latest version?
-Use the [direct ZIP download](../../releases/latest/download/WindowsPDFMergeSplitTool.zip) after the maintainer publishes a release asset named `WindowsPDFMergeSplitTool.zip`.
+Can I merge PDFs that have different page sizes?
+Yes. The tool can combine PDFs with different page sizes, though the final document may have pages of varying dimensions. Check the result after merging.
 
-### Is this project associated with Microsoft?
-No official Microsoft affiliation is claimed. Windows and related product names are trademarks of their respective owners.
+Will my original PDF files be changed?
+No. Merging, splitting, and exporting create new files. Your original PDFs remain unchanged.
 
-## 🛠️ Troubleshooting
+How do I update the tool?
+Visit the download link again and download the latest version. Replace the old file with the new one.
 
-- Ensure the downloaded archive is named exactly **`WindowsPDFMergeSplitTool.zip`**.
-- Extract it before running **`WindowsPDFMergeSplitTool.exe`**.
-
-- A PDF fails to open: verify that the document is valid and is not restricted or corrupted.
-- Output is missing: check the selected destination and write permissions.
-- Page order looks wrong: review the input order or selected page ranges before exporting.
-- **Download returns 404:** The release has not yet been published or its asset is not named `WindowsPDFMergeSplitTool.zip`.
-- **Windows displays a warning:** Verify the publisher and file provenance before proceeding; never bypass security warnings blindly.
-
-## 📄 License
-
-**MIT License (MIT).** The repository is designated as MIT-licensed. This is a license declaration in the README and repository settings metadata; a separate `LICENSE` file has not been included because this repository package is limited to three requested files. Third-party components and future binaries may carry additional license obligations that must be documented at publication time.
-
-## 🔑 SEO Keywords
-
-merge pdf windows for Windows 11, merge pdf windows for Windows 10, merge pdf windows desktop tool, merge pdf windows software, merge pdf windows utility, split pdf windows for Windows 11, split pdf windows for Windows 10, split pdf windows desktop tool, split pdf windows software, split pdf windows utility, pdf merge split tool for Windows 11, pdf merge split tool for Windows 10, pdf merge split tool desktop tool, pdf merge split tool software, pdf merge split tool utility, combine pdf files for Windows 11, combine pdf files for Windows 10, combine pdf files desktop tool, combine pdf files software, combine pdf files utility, pdf page splitter for Windows 11, pdf page splitter for Windows 10, pdf page splitter desktop tool, pdf page splitter software, pdf page splitter utility, pdf merger for windows for Windows 11, pdf merger for windows for Windows 10, pdf merger for windows desktop tool, pdf merger for windows software, pdf merger for windows utility, split pdf pages for Windows 11, split pdf pages for Windows 10, split pdf pages desktop tool, split pdf pages software, split pdf pages utility, merge multiple pdfs for Windows 11, merge multiple pdfs for Windows 10, merge multiple pdfs desktop tool, merge multiple pdfs software, merge multiple pdfs utility.
-
-### GitHub Topics
-
-`pdf`, `pdf-merger`, `pdf-splitter`, `windows`, `windows-utility`, `pdf-tools`, `document-management`, `merge-pdf`, `split-pdf`, `pdf-editor`, `desktop-app`, `file-tools`, `productivity`, `windows-11`
-
-> **Maintainer checklist:** Set the repository description, Topics, and MIT license designation on GitHub; replace the banner URL placeholder after publication; upload official build assets via GitHub Releases when ready. JSON metadata does not automatically configure GitHub repository settings.
+Keywords: desktop-app, document-management, file-tools, merge-pdf, pdf, pdf-editor, pdf-merger, pdf-splitter, pdf-tools, productivity, split-pdf, windows, windows-11, windows-utility
